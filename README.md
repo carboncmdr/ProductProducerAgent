@@ -32,7 +32,7 @@ Builds finished digital products (prompt packs / templates / ebooks / asset pack
 
 ## Built-in capabilities
 
-Common capabilities (anysearch, find-skill, etc.) are not duplicated in this repo; they are distributed via the `claude/` mirror of [CapabilityManagerAgent](https://github.com/xhqing/CapabilityManagerAgent) — clone that repo to get all shared capabilities.
+Common capabilities (anysearch, find-skill, etc.) are not duplicated in this repo; they are distributed via the `claude/` mirror of [CapabilityManagerAgent](https://github.com/carboncmdr/CapabilityManagerAgent) — clone that repo to get all shared capabilities.
 
 ## 约束 / Constraints
 
@@ -42,7 +42,7 @@ Passive-income products only (no courses / services / agency work); intermediate
 
 ## License & Attribution
 
-- Copyright (c) 2026 xhqing and contributors. Licensed under [MIT](LICENSE.md).
+- Copyright (c) 2026 carboncmdr and contributors. Licensed under [MIT](LICENSE.md).
 - When referencing this project, please keep the copyright notice and cite the source.
-- Project URL: <https://github.com/xhqing/ProductProducerAgent>
+- Project URL: <https://github.com/carboncmdr/ProductProducerAgent>
 

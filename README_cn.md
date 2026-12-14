@@ -30,7 +30,7 @@
 
 ## 内置能力 / Built-in skills
 
-通用能力（anysearch、find-skill 等）不在本仓库放副本，统一经 [CapabilityManagerAgent](https://github.com/xhqing/CapabilityManagerAgent) 的 `claude/` 镜像分发，clone 该仓库即得全部通用能力。
+通用能力（anysearch、find-skill 等）不在本仓库放副本，统一经 [CapabilityManagerAgent](https://github.com/carboncmdr/CapabilityManagerAgent) 的 `claude/` 镜像分发，clone 该仓库即得全部通用能力。
 
 ## 约束 / Constraints
 
@@ -38,6 +38,6 @@
 
 ## 版权与署名
 
-- 版权所有 `Copyright (c) 2026 xhqing and contributors`，许可证为 [MIT](LICENSE.md)。
+- 版权所有 `Copyright (c) 2026 carboncmdr and contributors`，许可证为 [MIT](LICENSE.md)。
 - 引用本项目时，请保留版权声明并注明来源。
-- 项目地址：<https://github.com/xhqing/ProductProducerAgent>
+- 项目地址：<https://github.com/carboncmdr/ProductProducerAgent>
